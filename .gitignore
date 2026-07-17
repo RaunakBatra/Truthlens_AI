@@ -4,6 +4,9 @@ backend/__pycache__/
 backend/*.pyc
 backend/.env
 
+# Models
+backend/models/
+
 # Node
 frontend/node_modules/
 frontend/dist/
